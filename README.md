@@ -1,13 +1,16 @@
 # RAG Citation Workspace
 
+[![CI](https://github.com/Azan-Ahmed/rag-citation-workspace/actions/workflows/ci.yml/badge.svg)](https://github.com/Azan-Ahmed/rag-citation-workspace/actions/workflows/ci.yml)
+
+**Live demo:** _deploying — link coming soon_
+
 **Answers you can audit.** A local-first retrieval-augmented generation workspace where every citation is machine-checked against its source before you trust it.
 
 Upload PDFs / text / markdown → sentence-aware chunking → hybrid **BM25 + vector** retrieval fused with **Reciprocal Rank Fusion** → grounded answers with inline citations `[1][2]` → a **citation verifier** that proves each quoted passage really exists in the source chunk, or flags it unverified.
 
 Built by **Tafsirul Ahmed Azan** (RUET CSE) as a portfolio project. **Zero dependencies** — plain Node.js ≥ 20, no `npm install`, no API key, no network needed for the full demo.
 
-![Screenshot placeholder](docs/screenshot.png)
-<!-- TODO: add a screenshot of the comparison view + verified citation panel -->
+![Ask, with receipts: a cited answer, its verified citation, and the exact quoted sentence highlighted in the source chunk](docs/screenshot.png)
 
 ## Quickstart (actually run)
 
@@ -17,6 +20,8 @@ node src/server.js          # or: npm start
 ```
 
 Then click **Load sample corpus**, ask *"How many books may students borrow and for how long?"*, and click citation `[1]` to see the exact quoted sentence highlighted on page 1 of the sample handbook PDF.
+
+Deploy: `render.yaml` describes a Render free web service (`node src/server.js`, health check `/api/health`, `HOST=0.0.0.0`, `PORT` injected by Render; optional provider keys are `sync: false` and unset by default, so demo mode needs no secrets). The index is in-memory/local, so uploads reset when a free instance sleeps or restarts — reload the labelled sample corpus from the UI.
 
 Run the tests:
 
@@ -222,7 +227,7 @@ tools, checked phrase-by-phrase against `src/pdf.js`:
 
 ## Roadmap
 
-- [ ] Real screenshot + short demo GIF
+- [ ] Short demo GIF (real screenshot added: `docs/screenshot.png`)
 - [ ] pgvector-backed store behind the same API (schema + SQL cosine verified on real Postgres; pgvector extension itself still needs a pgvector-enabled image — see Verification)
 - [ ] Cross-encoder reranking stage after RRF, with an eval set
 - [ ] pdf.js extraction option for complex PDFs, keeping the zero-dep path as default

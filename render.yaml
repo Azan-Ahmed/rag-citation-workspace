@@ -1,0 +1,35 @@
+# Render free-tier web service (zero dependencies; demo mode needs no keys).
+# Render injects PORT automatically; HOST must be 0.0.0.0 there (the local
+# default in src/server.js is 127.0.0.1). The index is in-memory / local
+# data/index.json, so uploads reset when the free instance sleeps/restarts;
+# the labelled sample corpus can be reloaded from the UI in one click.
+services:
+  - type: web
+    name: rag-citation-workspace
+    env: node
+    plan: free
+    buildCommand: echo ok
+    startCommand: node src/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: "24"
+      # Optional LLM answer adapter (OpenAI-compatible). Leave unset for
+      # the extractive demo mode, which needs no key. See .env.example.
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_BASE_URL
+        sync: false
+      - key: LLM_MODEL
+        sync: false
+      # Optional provider embeddings. Leave unset for local hashing/TF-IDF.
+      - key: EMBEDDING_PROVIDER
+        sync: false
+      - key: EMBEDDING_API_KEY
+        sync: false
+      - key: EMBEDDING_BASE_URL
+        sync: false
+      - key: EMBEDDING_MODEL
+        sync: false
