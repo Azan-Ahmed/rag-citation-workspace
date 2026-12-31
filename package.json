@@ -1,0 +1,14 @@
+{
+  "name": "rag-citation-workspace",
+  "version": "1.0.0",
+  "description": "Local-first RAG workspace with hybrid BM25+vector retrieval and a real citation verifier. Zero dependencies.",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/core.test.js test/pdf.test.js test/e2e.test.js",
+    "sample-pdf": "node scripts/make-sample-pdf.js samples/sample-handbook.pdf"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

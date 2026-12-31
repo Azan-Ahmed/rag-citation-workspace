@@ -1,0 +1,32 @@
+# Production path sketch — compose itself NOT run in the development
+# environment (no Docker there). The schema + SQL cosine path WAS verified
+# on a real embedded PostgreSQL 18.1 (verify/postgres-check.js); only the
+# pgvector extension needs this image. See README "Verification". The app itself runs with plain
+# `node src/server.js` and zero dependencies; this file documents how the
+# storage/queue layer would scale: Postgres + pgvector for chunks/embeddings,
+# Redis for an ingestion job queue.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: rag_workspace
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag_dev_password_change_me
+    ports:
+      - "5432:5432"
+    volumes:
+      - rag_db:/var/lib/postgresql/data
+    # Schema sketch:
+    #   CREATE EXTENSION vector;
+    #   CREATE TABLE chunks (id text PRIMARY KEY, doc_id text, page int,
+    #     text text, embedding vector(384));
+    #   CREATE INDEX ON chunks USING hnsw (embedding vector_cosine_ops);
+    #   -- BM25 side: tsvector column + GIN index, or ParadeDB pg_search.
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    # Ingestion jobs (parse -> chunk -> embed) would move here behind a
+    # BullMQ-style queue; SSE progress events stay the same.
+volumes:
+  rag_db:
