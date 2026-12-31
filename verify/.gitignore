@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+models/
+pgdata/
+pdf-out/
+.venv-pdf/
+*.pdf
+results/chunk-embeddings.json
