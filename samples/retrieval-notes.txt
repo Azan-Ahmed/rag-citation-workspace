@@ -1,0 +1,7 @@
+Retrieval Notes (SAMPLE DATA)
+
+BM25 is a lexical ranking function that scores a chunk by how often the query terms appear in it, weighted by how rare those terms are across the whole corpus. BM25 saturates term frequency, so repeating a word many times yields diminishing returns. Vector search instead compares embedding vectors with cosine similarity, which can match related wording even when exact terms differ.
+
+Hybrid retrieval runs lexical and vector search side by side and fuses the two ranked lists. Reciprocal Rank Fusion combines rankings using only the rank positions, which avoids comparing scores that live on incompatible scales. A citation verifier then checks that every quoted passage actually exists in its source chunk before an answer is trusted.
+
+Chunk size trades context against precision. Large chunks give an answer more surrounding context but dilute the signal of any single passage. Overlap between neighbouring chunks prevents a key sentence from being split across a boundary and lost to retrieval.
