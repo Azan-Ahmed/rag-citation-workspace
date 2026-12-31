@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Citation Workspace — answers you can audit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div>
+    <p class="kicker">Document intelligence · local-first · zero dependencies</p>
+    <h1>RAG Citation Workspace</h1>
+    <p class="lede">Hybrid BM25 + vector retrieval with Reciprocal Rank Fusion — and a citation verifier that checks every quoted passage really exists in its source before you trust the answer.</p>
+  </div>
+  <dl class="stats" id="stats" aria-label="Index statistics"></dl>
+</header>
+
+<main>
+  <section aria-labelledby="ingest-h" class="panel">
+    <h2 id="ingest-h"><span class="no">01</span> Ingest documents</h2>
+    <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Upload PDF, text or markdown files">
+      <p><strong>Drop .pdf, .txt or .md files here</strong> or click to choose. Max 5&nbsp;MB each.</p>
+      <input type="file" id="fileInput" accept=".pdf,.txt,.md" multiple hidden>
+    </div>
+    <div class="row">
+      <button id="sampleBtn" type="button">Load sample corpus</button>
+      <span class="hint">Fictional sample notes + a generated sample PDF, labelled as sample data.</span>
+    </div>
+    <ol id="progress" class="progress" aria-live="polite"></ol>
+    <div id="documents"></div>
+  </section>
+
+  <section aria-labelledby="chunks-h" class="panel">
+    <h2 id="chunks-h"><span class="no">02</span> Inspect the pipeline</h2>
+    <p class="hint">Every chunk with its page, character offsets and token count — exactly what retrieval sees.</p>
+    <div id="chunks" class="chunks"></div>
+  </section>
+
+  <section aria-labelledby="compare-h" class="panel">
+    <h2 id="compare-h"><span class="no">03</span> Compare retrievers</h2>
+    <form id="searchForm" class="row">
+      <label class="sr" for="searchInput">Search query</label>
+      <input id="searchInput" type="search" placeholder="e.g. how does reciprocal rank fusion combine rankings?" required>
+      <button type="submit">Search</button>
+    </form>
+    <div class="compare">
+      <div><h3>BM25 <span class="tag">lexical</span></h3><ol id="colBm25" class="results"></ol></div>
+      <div><h3>Vector <span class="tag">hashing/TF-IDF</span></h3><ol id="colVector" class="results"></ol></div>
+      <div><h3>Hybrid <span class="tag">RRF k=60</span></h3><ol id="colHybrid" class="results"></ol></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ask-h" class="panel">
+    <h2 id="ask-h"><span class="no">04</span> Ask, with receipts</h2>
+    <form id="askForm" class="row">
+      <label class="sr" for="askInput">Question</label>
+      <input id="askInput" type="text" placeholder="e.g. How many books may students borrow, and for how long?" required>
+      <button type="submit">Ask</button>
+    </form>
+    <p class="hint">Demo mode is extractive: it quotes retrieved sentences verbatim and invents nothing. Click a citation to see the source chunk with the quote highlighted.</p>
+    <div id="answer" aria-live="polite"></div>
+    <div id="sourceViewer"></div>
+  </section>
+
+  <section aria-labelledby="verify-h" class="panel">
+    <h2 id="verify-h"><span class="no">05</span> Citation verifier</h2>
+    <p class="hint">Paste any quote and check it against a chunk. Try altering a word in a real quote — the verifier should flag it.</p>
+    <form id="verifyForm">
+      <label for="verifyQuote">Quote to check</label>
+      <textarea id="verifyQuote" rows="2" required placeholder="Students may borrow up to four books at a time for a period of fourteen days."></textarea>
+      <label for="verifyChunk">Against chunk</label>
+      <select id="verifyChunk"></select>
+      <button type="submit">Verify citation</button>
+    </form>
+    <div id="verifyResult" aria-live="polite"></div>
+  </section>
+</main>
+<footer><p>Built by Tafsirul Ahmed Azan · RUET CSE · Demo embeddings are local hashing/TF-IDF, not a semantic model — see README for honest limitations.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
