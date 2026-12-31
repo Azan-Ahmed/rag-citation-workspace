@@ -1,0 +1,369 @@
+{
+  "ranAt": "2026-12-31T05:04:23.513Z",
+  "embeddingModel": "Xenova/all-MiniLM-L6-v2",
+  "postgresStartMs": 8572,
+  "serverVersion": "18.1",
+  "pgvector": {
+    "available": false,
+    "error": "extension \"vector\" is not available",
+    "code": "0A000"
+  },
+  "availableExtensionsChecked": [
+    {
+      "name": "pg_trgm",
+      "default_version": "1.6"
+    }
+  ],
+  "insertedChunks": 14,
+  "insertMs": 167,
+  "queryEmbedderLoadMs": 204,
+  "queries": [
+    {
+      "query": "How many books may students borrow and for how long?",
+      "kind": "lexical",
+      "sqlMs": 23,
+      "goldChunkIds": [
+        "c8"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c8",
+          "cosine": 0.469
+        },
+        {
+          "id": "c12",
+          "cosine": 0.325
+        },
+        {
+          "id": "c11",
+          "cosine": 0.285
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c8",
+          "cosine": 0.469
+        },
+        {
+          "id": "c12",
+          "cosine": 0.325
+        },
+        {
+          "id": "c11",
+          "cosine": 0.285
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    },
+    {
+      "query": "What time does the library open and close?",
+      "kind": "lexical",
+      "sqlMs": 6,
+      "goldChunkIds": [
+        "c8"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c8",
+          "cosine": 0.441
+        },
+        {
+          "id": "c0",
+          "cosine": 0.197
+        },
+        {
+          "id": "c10",
+          "cosine": 0.172
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c8",
+          "cosine": 0.441
+        },
+        {
+          "id": "c0",
+          "cosine": 0.197
+        },
+        {
+          "id": "c10",
+          "cosine": 0.172
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    },
+    {
+      "query": "What are the four conditions required for deadlock?",
+      "kind": "lexical",
+      "sqlMs": 2,
+      "goldChunkIds": [
+        "c2"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c2",
+          "cosine": 0.62
+        },
+        {
+          "id": "c7",
+          "cosine": 0.161
+        },
+        {
+          "id": "c11",
+          "cosine": 0.16
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c2",
+          "cosine": 0.62
+        },
+        {
+          "id": "c7",
+          "cosine": 0.161
+        },
+        {
+          "id": "c11",
+          "cosine": 0.16
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    },
+    {
+      "query": "How does a binary search tree keep keys sorted?",
+      "kind": "lexical",
+      "sqlMs": 1,
+      "goldChunkIds": [
+        "c0"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c1",
+          "cosine": 0.71
+        },
+        {
+          "id": "c0",
+          "cosine": 0.441
+        },
+        {
+          "id": "c5",
+          "cosine": 0.301
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c1",
+          "cosine": 0.71
+        },
+        {
+          "id": "c0",
+          "cosine": 0.441
+        },
+        {
+          "id": "c5",
+          "cosine": 0.301
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": false
+    },
+    {
+      "query": "Why does BM25 saturate term frequency?",
+      "kind": "lexical",
+      "sqlMs": 2,
+      "goldChunkIds": [
+        "c4"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c4",
+          "cosine": 0.584
+        },
+        {
+          "id": "c1",
+          "cosine": 0.194
+        },
+        {
+          "id": "c7",
+          "cosine": 0.172
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c4",
+          "cosine": 0.584
+        },
+        {
+          "id": "c1",
+          "cosine": 0.194
+        },
+        {
+          "id": "c7",
+          "cosine": 0.172
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    },
+    {
+      "query": "What percentage of the grade is continuous assessment?",
+      "kind": "lexical",
+      "sqlMs": 2,
+      "goldChunkIds": [
+        "c12"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c12",
+          "cosine": 0.693
+        },
+        {
+          "id": "c6",
+          "cosine": 0.208
+        },
+        {
+          "id": "c13",
+          "cosine": 0.2
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c12",
+          "cosine": 0.693
+        },
+        {
+          "id": "c6",
+          "cosine": 0.208
+        },
+        {
+          "id": "c13",
+          "cosine": 0.2
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    },
+    {
+      "query": "Can I take books home from the library, and when must I return them?",
+      "kind": "paraphrase",
+      "sqlMs": 2,
+      "goldChunkIds": [
+        "c8"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c8",
+          "cosine": 0.377
+        },
+        {
+          "id": "c9",
+          "cosine": 0.254
+        },
+        {
+          "id": "c0",
+          "cosine": 0.196
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c8",
+          "cosine": 0.377
+        },
+        {
+          "id": "c9",
+          "cosine": 0.254
+        },
+        {
+          "id": "c0",
+          "cosine": 0.196
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    },
+    {
+      "query": "What happens to files I leave on a lab computer?",
+      "kind": "paraphrase",
+      "sqlMs": 62,
+      "goldChunkIds": [
+        "c10"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c10",
+          "cosine": 0.405
+        },
+        {
+          "id": "c11",
+          "cosine": 0.377
+        },
+        {
+          "id": "c8",
+          "cosine": 0.292
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c10",
+          "cosine": 0.405
+        },
+        {
+          "id": "c11",
+          "cosine": 0.377
+        },
+        {
+          "id": "c8",
+          "cosine": 0.292
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    },
+    {
+      "query": "How are marks split between coursework and the final exam?",
+      "kind": "paraphrase",
+      "sqlMs": 3,
+      "goldChunkIds": [
+        "c12"
+      ],
+      "sqlTop3": [
+        {
+          "id": "c12",
+          "cosine": 0.529
+        },
+        {
+          "id": "c13",
+          "cosine": 0.28
+        },
+        {
+          "id": "c11",
+          "cosine": 0.279
+        }
+      ],
+      "jsTop3": [
+        {
+          "id": "c12",
+          "cosine": 0.529
+        },
+        {
+          "id": "c13",
+          "cosine": 0.28
+        },
+        {
+          "id": "c11",
+          "cosine": 0.279
+        }
+      ],
+      "sqlMatchesJs": true,
+      "goldInSqlTop1": true
+    }
+  ],
+  "summary": {
+    "queries": 9,
+    "sqlMatchesJs": 9,
+    "goldTop1": 8
+  }
+}

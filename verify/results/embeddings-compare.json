@@ -1,0 +1,671 @@
+{
+  "ranAt": "2026-12-31T04:40:06.626Z",
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "dtype": "q8",
+  "modelLoadMs": 31479,
+  "chunkEmbedMs": {
+    "realModel": 143,
+    "hashing": 1
+  },
+  "chunks": 14,
+  "chunkConfig": "350/60",
+  "dim": 384,
+  "summary": {
+    "all": {
+      "hashing": {
+        "queries": 14,
+        "top1": 11,
+        "top3": 11,
+        "meanGoldRank": 2,
+        "meanReciprocalRank": 0.827
+      },
+      "realModel": {
+        "queries": 14,
+        "top1": 13,
+        "top3": 14,
+        "meanGoldRank": 1.071,
+        "meanReciprocalRank": 0.964
+      }
+    },
+    "lexical": {
+      "hashing": {
+        "queries": 8,
+        "top1": 7,
+        "top3": 7,
+        "meanGoldRank": 1.375,
+        "meanReciprocalRank": 0.906
+      },
+      "realModel": {
+        "queries": 8,
+        "top1": 7,
+        "top3": 8,
+        "meanGoldRank": 1.125,
+        "meanReciprocalRank": 0.938
+      }
+    },
+    "paraphrase": {
+      "hashing": {
+        "queries": 6,
+        "top1": 4,
+        "top3": 4,
+        "meanGoldRank": 2.833,
+        "meanReciprocalRank": 0.721
+      },
+      "realModel": {
+        "queries": 6,
+        "top1": 6,
+        "top3": 6,
+        "meanGoldRank": 1,
+        "meanReciprocalRank": 1
+      }
+    },
+    "agreement": {
+      "sameTop1": 10,
+      "meanTop3Overlap": 1.571
+    }
+  },
+  "rows": [
+    {
+      "query": "How many books may students borrow and for how long?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c8"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c8",
+            "score": 0.213
+          },
+          {
+            "id": "c11",
+            "score": 0.094
+          },
+          {
+            "id": "c5",
+            "score": 0.06
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c8",
+            "score": 0.469
+          },
+          {
+            "id": "c12",
+            "score": 0.325
+          },
+          {
+            "id": "c11",
+            "score": 0.285
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": true
+    },
+    {
+      "query": "What time does the library open and close?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c8"
+      ],
+      "hashing": {
+        "goldRank": 4,
+        "top3": [
+          {
+            "id": "c1",
+            "score": 0.059
+          },
+          {
+            "id": "c7",
+            "score": 0.051
+          },
+          {
+            "id": "c4",
+            "score": 0.04
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c8",
+            "score": 0.441
+          },
+          {
+            "id": "c0",
+            "score": 0.197
+          },
+          {
+            "id": "c10",
+            "score": 0.172
+          }
+        ]
+      },
+      "top3Overlap": 0,
+      "sameTop1": false
+    },
+    {
+      "query": "What are the four conditions required for deadlock?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c2"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c2",
+            "score": 0.294
+          },
+          {
+            "id": "c3",
+            "score": 0.082
+          },
+          {
+            "id": "c7",
+            "score": 0.022
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c2",
+            "score": 0.62
+          },
+          {
+            "id": "c7",
+            "score": 0.161
+          },
+          {
+            "id": "c11",
+            "score": 0.16
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": true
+    },
+    {
+      "query": "How does a binary search tree keep keys sorted?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c0"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c0",
+            "score": 0.345
+          },
+          {
+            "id": "c1",
+            "score": 0.236
+          },
+          {
+            "id": "c11",
+            "score": 0.178
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 2,
+        "top3": [
+          {
+            "id": "c1",
+            "score": 0.71
+          },
+          {
+            "id": "c0",
+            "score": 0.441
+          },
+          {
+            "id": "c5",
+            "score": 0.301
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": false
+    },
+    {
+      "query": "Why does BM25 saturate term frequency?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c4"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c4",
+            "score": 0.218
+          },
+          {
+            "id": "c7",
+            "score": 0.14
+          },
+          {
+            "id": "c0",
+            "score": 0.132
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c4",
+            "score": 0.584
+          },
+          {
+            "id": "c1",
+            "score": 0.194
+          },
+          {
+            "id": "c7",
+            "score": 0.172
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": true
+    },
+    {
+      "query": "What percentage of the grade is continuous assessment?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c12"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c12",
+            "score": 0.331
+          },
+          {
+            "id": "c6",
+            "score": 0.01
+          },
+          {
+            "id": "c1",
+            "score": 0
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c12",
+            "score": 0.693
+          },
+          {
+            "id": "c6",
+            "score": 0.208
+          },
+          {
+            "id": "c13",
+            "score": 0.2
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": true
+    },
+    {
+      "query": "Where are the computing labs located?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c10"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c10",
+            "score": 0.256
+          },
+          {
+            "id": "c8",
+            "score": 0.097
+          },
+          {
+            "id": "c1",
+            "score": 0.084
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c10",
+            "score": 0.71
+          },
+          {
+            "id": "c11",
+            "score": 0.369
+          },
+          {
+            "id": "c3",
+            "score": 0.257
+          }
+        ]
+      },
+      "top3Overlap": 1,
+      "sameTop1": true
+    },
+    {
+      "query": "How much memory can the 8086 address?",
+      "kind": "lexical",
+      "goldChunkIds": [
+        "c3"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c3",
+            "score": 0.228
+          },
+          {
+            "id": "c2",
+            "score": 0.129
+          },
+          {
+            "id": "c0",
+            "score": 0.09
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c3",
+            "score": 0.75
+          },
+          {
+            "id": "c7",
+            "score": 0.189
+          },
+          {
+            "id": "c8",
+            "score": 0.143
+          }
+        ]
+      },
+      "top3Overlap": 1,
+      "sameTop1": true
+    },
+    {
+      "query": "Can I take books home from the library, and when must I return them?",
+      "kind": "paraphrase",
+      "goldChunkIds": [
+        "c8"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c8",
+            "score": 0.127
+          },
+          {
+            "id": "c10",
+            "score": 0.045
+          },
+          {
+            "id": "c9",
+            "score": 0.043
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c8",
+            "score": 0.377
+          },
+          {
+            "id": "c9",
+            "score": 0.254
+          },
+          {
+            "id": "c0",
+            "score": 0.196
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": true
+    },
+    {
+      "query": "What happens to files I leave on a lab computer?",
+      "kind": "paraphrase",
+      "goldChunkIds": [
+        "c10"
+      ],
+      "hashing": {
+        "goldRank": 8,
+        "top3": [
+          {
+            "id": "c8",
+            "score": 0.167
+          },
+          {
+            "id": "c11",
+            "score": 0.145
+          },
+          {
+            "id": "c13",
+            "score": 0.092
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c10",
+            "score": 0.405
+          },
+          {
+            "id": "c11",
+            "score": 0.377
+          },
+          {
+            "id": "c8",
+            "score": 0.292
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": false
+    },
+    {
+      "query": "How are marks split between coursework and the final exam?",
+      "kind": "paraphrase",
+      "goldChunkIds": [
+        "c12"
+      ],
+      "hashing": {
+        "goldRank": 5,
+        "top3": [
+          {
+            "id": "c7",
+            "score": 0.13
+          },
+          {
+            "id": "c13",
+            "score": 0.125
+          },
+          {
+            "id": "c4",
+            "score": 0.095
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c12",
+            "score": 0.529
+          },
+          {
+            "id": "c13",
+            "score": 0.28
+          },
+          {
+            "id": "c11",
+            "score": 0.279
+          }
+        ]
+      },
+      "top3Overlap": 1,
+      "sameTop1": false
+    },
+    {
+      "query": "What must I bring to every microprocessor lab session?",
+      "kind": "paraphrase",
+      "goldChunkIds": [
+        "c11"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c11",
+            "score": 0.445
+          },
+          {
+            "id": "c0",
+            "score": 0.132
+          },
+          {
+            "id": "c13",
+            "score": 0.079
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c11",
+            "score": 0.723
+          },
+          {
+            "id": "c10",
+            "score": 0.498
+          },
+          {
+            "id": "c3",
+            "score": 0.297
+          }
+        ]
+      },
+      "top3Overlap": 1,
+      "sameTop1": true
+    },
+    {
+      "query": "How does the CPU form a physical memory address from segment and offset?",
+      "kind": "paraphrase",
+      "goldChunkIds": [
+        "c3"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c3",
+            "score": 0.293
+          },
+          {
+            "id": "c2",
+            "score": 0.099
+          },
+          {
+            "id": "c7",
+            "score": 0.018
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c3",
+            "score": 0.687
+          },
+          {
+            "id": "c7",
+            "score": 0.235
+          },
+          {
+            "id": "c0",
+            "score": 0.183
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": true
+    },
+    {
+      "query": "Why combine keyword search with vector search instead of using one?",
+      "kind": "paraphrase",
+      "goldChunkIds": [
+        "c5"
+      ],
+      "hashing": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c5",
+            "score": 0.381
+          },
+          {
+            "id": "c0",
+            "score": 0.163
+          },
+          {
+            "id": "c1",
+            "score": 0.078
+          }
+        ]
+      },
+      "realModel": {
+        "goldRank": 1,
+        "top3": [
+          {
+            "id": "c5",
+            "score": 0.649
+          },
+          {
+            "id": "c1",
+            "score": 0.359
+          },
+          {
+            "id": "c4",
+            "score": 0.326
+          }
+        ]
+      },
+      "top3Overlap": 2,
+      "sameTop1": true
+    }
+  ]
+}

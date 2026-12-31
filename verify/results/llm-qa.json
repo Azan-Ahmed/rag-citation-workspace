@@ -1,0 +1,219 @@
+{
+  "ranAt": "2026-12-31T05:03:19.131Z",
+  "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+  "dtype": "q4f16",
+  "modelLoadMs": 3168,
+  "shim": "POST /v1/chat/completions (OpenAI shape), greedy decoding, max_new_tokens=220",
+  "adapter": "src/providers.js llmAnswer() + postCheckLlmAnswer() + src/citations.js verifyQuote()",
+  "totals": {
+    "questions": 4,
+    "attempts": 8,
+    "grounded": 2,
+    "citationsTotal": 2,
+    "citationsVerified": 2,
+    "citationsUnverified": 0,
+    "problemsTotal": 6
+  },
+  "results": [
+    {
+      "question": "How many books may students borrow and for how long?",
+      "attempt": 1,
+      "askMs": 6518,
+      "answer": "\"The central library opens at eight in the morning and closes at ten at night during term time.\" [1]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 2,
+          "chunkId": "c11",
+          "label": "sample-handbook.pdf p.2 #3"
+        }
+      ],
+      "grounded": true,
+      "problems": [],
+      "citations": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "quote": "The central library opens at eight in the morning and closes at ten at night during term time.",
+          "verified": true,
+          "method": "exact-normalized",
+          "score": 1,
+          "reason": "Quote found verbatim (after whitespace/case/punctuation normalisation)"
+        }
+      ]
+    },
+    {
+      "question": "How many books may students borrow and for how long?",
+      "attempt": 2,
+      "askMs": 6202,
+      "answer": "\"The central library opens at eight in the morning and closes at ten at night during term time.\" [1]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 2,
+          "chunkId": "c11",
+          "label": "sample-handbook.pdf p.2 #3"
+        }
+      ],
+      "grounded": true,
+      "problems": [],
+      "citations": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "quote": "The central library opens at eight in the morning and closes at ten at night during term time.",
+          "verified": true,
+          "method": "exact-normalized",
+          "score": 1,
+          "reason": "Quote found verbatim (after whitespace/case/punctuation normalisation)"
+        }
+      ]
+    },
+    {
+      "question": "What are the four conditions required for deadlock?",
+      "attempt": 1,
+      "askMs": 7499,
+      "answer": "Deadlock requires four conditions to hold at once: mutual exclusion, hold and wait, no preemption, and circular wait [2]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c2",
+          "label": "cse-study-notes.md p.1 #2"
+        },
+        {
+          "n": 2,
+          "chunkId": "c3",
+          "label": "cse-study-notes.md p.1 #3"
+        }
+      ],
+      "grounded": false,
+      "problems": [
+        "Citation [2] has no quoted phrase to verify"
+      ],
+      "citations": []
+    },
+    {
+      "question": "What are the four conditions required for deadlock?",
+      "attempt": 2,
+      "askMs": 7290,
+      "answer": "Deadlock requires four conditions to hold at once: mutual exclusion, hold and wait, no preemption, and circular wait [2]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c2",
+          "label": "cse-study-notes.md p.1 #2"
+        },
+        {
+          "n": 2,
+          "chunkId": "c3",
+          "label": "cse-study-notes.md p.1 #3"
+        }
+      ],
+      "grounded": false,
+      "problems": [
+        "Citation [2] has no quoted phrase to verify"
+      ],
+      "citations": []
+    },
+    {
+      "question": "What percentage of the final grade is continuous assessment?",
+      "attempt": 1,
+      "askMs": 3420,
+      "answer": "40% [1]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c12",
+          "label": "sample-handbook.pdf p.3 #4"
+        },
+        {
+          "n": 2,
+          "chunkId": "c6",
+          "label": "retrieval-notes.txt p.1 #2"
+        }
+      ],
+      "grounded": false,
+      "problems": [
+        "Citation [1] has no quoted phrase to verify"
+      ],
+      "citations": []
+    },
+    {
+      "question": "What percentage of the final grade is continuous assessment?",
+      "attempt": 2,
+      "askMs": 3377,
+      "answer": "40% [1]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c12",
+          "label": "sample-handbook.pdf p.3 #4"
+        },
+        {
+          "n": 2,
+          "chunkId": "c6",
+          "label": "retrieval-notes.txt p.1 #2"
+        }
+      ],
+      "grounded": false,
+      "problems": [
+        "Citation [1] has no quoted phrase to verify"
+      ],
+      "citations": []
+    },
+    {
+      "question": "What is the fine for returning a library book late?",
+      "attempt": 1,
+      "askMs": 5091,
+      "answer": "The library returns a library book late by 30 minutes. [2]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 2,
+          "chunkId": "c2",
+          "label": "cse-study-notes.md p.1 #2"
+        }
+      ],
+      "grounded": false,
+      "problems": [
+        "Citation [2] has no quoted phrase to verify"
+      ],
+      "citations": []
+    },
+    {
+      "question": "What is the fine for returning a library book late?",
+      "attempt": 2,
+      "askMs": 4907,
+      "answer": "The library returns a library book late by 30 minutes. [2]",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 2,
+          "chunkId": "c2",
+          "label": "cse-study-notes.md p.1 #2"
+        }
+      ],
+      "grounded": false,
+      "problems": [
+        "Citation [2] has no quoted phrase to verify"
+      ],
+      "citations": []
+    }
+  ]
+}

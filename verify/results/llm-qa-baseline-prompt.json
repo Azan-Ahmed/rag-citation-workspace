@@ -1,0 +1,133 @@
+{
+  "ranAt": "2026-12-31T04:52:38.951Z",
+  "model": "onnx-community/Qwen2.5-0.5B-Instruct",
+  "dtype": "q4f16",
+  "modelLoadMs": 522221,
+  "shim": "POST /v1/chat/completions (OpenAI shape), greedy decoding, max_new_tokens=220",
+  "adapter": "src/providers.js llmAnswer() + postCheckLlmAnswer() + src/citations.js verifyQuote()",
+  "totals": {
+    "questions": 4,
+    "grounded": 0,
+    "citationsTotal": 0,
+    "citationsVerified": 0,
+    "citationsUnverified": 0,
+    "problemsTotal": 0
+  },
+  "results": [
+    {
+      "question": "How many books may students borrow and for how long?",
+      "askMs": 7023,
+      "answer": "Four",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 2,
+          "chunkId": "c11",
+          "label": "sample-handbook.pdf p.2 #3"
+        },
+        {
+          "n": 3,
+          "chunkId": "c10",
+          "label": "sample-handbook.pdf p.2 #2"
+        },
+        {
+          "n": 4,
+          "chunkId": "c4",
+          "label": "retrieval-notes.txt p.1 #0"
+        }
+      ],
+      "grounded": false,
+      "problems": [],
+      "citations": []
+    },
+    {
+      "question": "What are the four conditions required for deadlock?",
+      "askMs": 15583,
+      "answer": "deadlock requires four conditions to hold at once: mutual exclusion, hold and wait, no preemption, and circular wait.",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c2",
+          "label": "cse-study-notes.md p.1 #2"
+        },
+        {
+          "n": 2,
+          "chunkId": "c3",
+          "label": "cse-study-notes.md p.1 #3"
+        },
+        {
+          "n": 3,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 4,
+          "chunkId": "c7",
+          "label": "retrieval-notes.txt p.1 #3"
+        }
+      ],
+      "grounded": false,
+      "problems": [],
+      "citations": []
+    },
+    {
+      "question": "What percentage of the final grade is continuous assessment?",
+      "askMs": 7181,
+      "answer": "Forty percent",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c12",
+          "label": "sample-handbook.pdf p.3 #4"
+        },
+        {
+          "n": 2,
+          "chunkId": "c6",
+          "label": "retrieval-notes.txt p.1 #2"
+        },
+        {
+          "n": 3,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 4,
+          "chunkId": "c10",
+          "label": "sample-handbook.pdf p.2 #2"
+        }
+      ],
+      "grounded": false,
+      "problems": [],
+      "citations": []
+    },
+    {
+      "question": "What is the fine for returning a library book late?",
+      "askMs": 5027,
+      "answer": "round robin",
+      "contexts": [
+        {
+          "n": 1,
+          "chunkId": "c8",
+          "label": "sample-handbook.pdf p.1 #0"
+        },
+        {
+          "n": 2,
+          "chunkId": "c2",
+          "label": "cse-study-notes.md p.1 #2"
+        },
+        {
+          "n": 3,
+          "chunkId": "c6",
+          "label": "retrieval-notes.txt p.1 #2"
+        }
+      ],
+      "grounded": false,
+      "problems": [],
+      "citations": []
+    }
+  ]
+}
