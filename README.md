@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Azan-Ahmed/rag-citation-workspace/actions/workflows/ci.yml/badge.svg)](https://github.com/Azan-Ahmed/rag-citation-workspace/actions/workflows/ci.yml)
 
-**Live demo:** _deploying — link coming soon_
+**Live demo:** https://rag-citation-workspace.onrender.com _(free tier — first load may take ~50s to wake)_
 
 **Answers you can audit.** A local-first retrieval-augmented generation workspace where every citation is machine-checked against its source before you trust it.
 
